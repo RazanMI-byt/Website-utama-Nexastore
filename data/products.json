@@ -1,0 +1,185 @@
+{
+    "products": [{
+            "id": 6,
+            "title": "Disney",
+            "image": "https://i.pinimg.com/736x/a8/cb/de/a8cbdef0355ad508eb90b6b6143a0fa1.jpg",
+            "price": 22000,
+            "category": "Featured Products"
+        },
+
+        {
+            "id": 3,
+            "title": "Drama Box",
+            "image": "https://i.pinimg.com/736x/e5/eb/d7/e5ebd75fb779a95ae6aa1be55ea2f19f.jpg",
+            "price": 14000,
+            "category": "Special Products"
+        },
+        {
+            "id": 4,
+            "title": "Get contact",
+            "image": "https://i.pinimg.com/736x/71/52/99/7152997288041c754270fc3edee338d7.jpg",
+            "price": 15000,
+            "category": "Special Products"
+        },
+        {
+            "id": 8,
+            "title": "Iqiyi",
+            "image": "https://i.pinimg.com/1200x/e9/2a/91/e92a91f61fa1013670918df4cafe7ba2.jpg",
+            "price": 5000,
+            "category": "Featured Products"
+        },
+        {
+            "id": 5,
+            "title": "Youtube",
+            "image": "https://i.pinimg.com/736x/25/46/b8/2546b854bdd4bb1abf203a6cca1035f5.jpg",
+            "price": 5000,
+            "category": "Special Products"
+        },
+
+        {
+            "id": 7,
+            "title": "Brainly",
+            "image": "https://i.pinimg.com/736x/ec/28/fb/ec28fbd2b61efef452487518b4150f7a.jpg",
+            "price": 10000,
+            "category": "Featured Products"
+        },
+
+
+        {
+            "id": 10,
+            "title": "Viu",
+            "image": "https://i.pinimg.com/736x/af/14/e1/af14e143bf6915b6ef27f8960747ea9f.jpg",
+            "price": 6000,
+            "category": "Special Products"
+        },
+        {
+            "id": 11,
+            "title": "Meitu",
+            "image": "https://i.pinimg.com/736x/65/30/91/6530910f22174cc6fbfcad79f50ecfc5.jpg",
+            "price": 10000,
+            "category": "Special Products"
+        },
+        {
+            "id": 13,
+            "title": "Drakor id",
+            "image": "https://i.pinimg.com/736x/15/4d/7a/154d7aac4ea38b599e63880c01ca00f1.jpg",
+            "price": 15000,
+            "category": "Trending Products"
+        },
+        {
+            "id": 12,
+            "title": "Suntik ig",
+            "image": "https://i.pinimg.com/736x/20/4d/85/204d853d575cfe1cb606bd06ea84e7fb.jpg",
+            "price": 10000,
+            "category": "Special Products"
+        },
+
+        {
+            "id": 14,
+            "title": "Suntik Tiktok",
+            "image": "https://i.pinimg.com/736x/78/f9/33/78f9333416b0b46b544591e05767d7c3.jpg",
+            "price": 10000,
+            "category": "Trending Products"
+        },
+        {
+            "id": 9,
+            "title": "Suntik Facebook",
+            "image": "https://i.pinimg.com/736x/7b/ed/39/7bed398644d61cae7c4dd853b558a1c9.jpg",
+            "price": 10000,
+            "category": "Special Products"
+        },
+        {
+            "id": 15,
+            "title": "Google Drive",
+            "image": "https://i.pinimg.com/1200x/72/64/81/726481dd73c074c25f1656581c72831a.jpg",
+            "price": 38000,
+            "category": "Trending Products"
+        },
+        {
+            "id": 16,
+            "title": "Camscanner",
+            "image": "https://i.pinimg.com/736x/10/48/6a/10486a481974414c2f0593ed61c78e72.jpg",
+            "price": 28000,
+            "category": "Special Products"
+        },
+        {
+            "id": 17,
+            "title": "In shoot",
+            "image": "https://i.pinimg.com/736x/c6/f5/fc/c6f5fc595585a6246550eff968648f60.jpg",
+            "price": 42000,
+            "category": "Trending Products"
+        },
+        {
+            "id": 2,
+            "title": "Light room",
+            "image": "https://i.pinimg.com/736x/d3/a6/5a/d3a65a607706b148b168b84971659383.jpg",
+            "price": 40000,
+            "category": "Special Products"
+        },
+        {
+            "id": 18,
+            "title": "Netflix",
+            "image": "https://i.pinimg.com/1200x/73/a7/28/73a72898a5265702b913ff227b8a0204.jpg",
+            "price": 27000,
+            "category": "Trending Products"
+        },
+        {
+            "id": 20,
+            "title": "Lok Lok",
+            "image": "https://i.pinimg.com/736x/2f/6c/e0/2f6ce0ee6a3b2b7c922cd9544c56f9c6.jpg",
+            "price": 20000,
+            "category": "Special Products"
+        },
+        {
+            "id": 19,
+            "title": "Quillbot",
+            "image": "https://i.pinimg.com/736x/5e/e5/ac/5ee5aca8d80c420bb5bdbbe539f9a7dc.jpg",
+            "price": 22000,
+            "category": "Trending Products"
+        },
+        {
+            "id": 1,
+            "title": "VPN",
+            "image": "https://i.pinimg.com/736x/67/10/93/671093846b97c858be22068a918b60e6.jpg",
+            "price": 2000,
+            "category": "Special Products"
+        },
+        {
+            "id": 24,
+            "title": "Pulsa",
+            "image": "https://i.pinimg.com/736x/57/c8/81/57c8812a6610291a131dc9df75af8a72.jpg",
+            "price": 5000,
+            "category": "Featured Products"
+        },
+        {
+            "id": 21,
+            "title": "mobile legends dm",
+            "image": "https://i.pinimg.com/736x/71/d2/14/71d2141b6bedf4841528fce2c181597e.jpg",
+            "price": 5000,
+            "category": "Trending Products"
+        },
+
+        {
+            "id": 25,
+            "title": "Wink",
+            "image": "https://i.pinimg.com/736x/36/b0/27/36b02705dcdfa115890abd70351cd17a.jpg",
+            "price": 40000,
+            "category": "Special Products"
+        },
+        {
+            "id": 22,
+            "title": "Hb gogo",
+            "image": "https://i.pinimg.com/1200x/82/27/5d/82275d7cab3b86d973bd1ce1c3aabdde.jpg",
+            "price": 20000,
+            "category": "Trending Products"
+        },
+        {
+            "id": 23,
+            "title": "Apple Music",
+            "image": "https://i.pinimg.com/1200x/6f/5f/e5/6f5fe5d261b0b2f59c14bfaa0517bb15.jpg",
+            "price": 30000,
+            "category": "Featured Products"
+        }
+
+    ]
+}
